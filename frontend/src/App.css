@@ -1,0 +1,82 @@
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+header {
+  margin-bottom: 1.5rem;
+}
+
+header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+}
+
+header p {
+  margin: 0;
+  color: #536471;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.controls input {
+  width: 100px;
+  padding: 0.5rem;
+  border: 1px solid #cfd9de;
+  border-radius: 4px;
+}
+
+.status {
+  color: #536471;
+}
+
+.error {
+  padding: 1rem;
+  background: #fde8e8;
+  border: 1px solid #f4212e;
+  border-radius: 8px;
+  color: #8b0000;
+}
+
+.error .hint {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: #536471;
+}
+
+.tweet-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tweet-card {
+  padding: 1rem;
+  border: 1px solid #cfd9de;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.tweet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.tweet-date {
+  font-size: 0.85rem;
+  color: #536471;
+}
+
+.tweet-content {
+  margin: 0;
+  line-height: 1.4;
+}
